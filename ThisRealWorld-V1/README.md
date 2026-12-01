@@ -1,9 +1,13 @@
-# ThisRealWorld™ — V1: First Sight
+# ThisRealWorld™ — V1.1: First Sight / deployment repair
 Just this. Only this. / Wonder is better shared.
 
 A private, experimental iPhone Safari web app. No dependencies or build step. Native iOS distribution is not included. Preview locally before enabling paid AI.
 
 ## Deploy on Netlify
+
+**Mac quick deployment:** unzip the full package, open `DEPLOY-TO-NETLIFY.command` (or run `bash DEPLOY-TO-NETLIFY.command` in Terminal). Sign in if prompted, select the existing ThisRealWorld project, and publish. If you use Git instead, upload the files at this ZIP’s root, with `netlify.toml` and `public` at the repository root. Do not upload an enclosing folder.
+
+**404 repair:** the publish directory must be `public`, which contains `index.html`. For a complete working AI companion use CLI or Git deployment so the session function is deployed as well.
 1. Unzip, create a private GitHub repository, and upload the contents of this folder (netlify.toml at its root). Connect the repository to a new Netlify project. Use no build command, publish `public`, functions `netlify/functions` (configured in netlify.toml). Alternatively, use Netlify CLI from this folder: `npx netlify-cli deploy --prod` (sign in and create/link a project first). Static drag-and-drop of public alone will not deploy the server function.
 2. In Netlify project configuration > Environment variables, set `OPENAI_API_KEY` to your existing API key, and `EXPLORE_PASSCODE` to a strong unique secret of at least 12 characters (prefer 24+ random characters). Functions scope if available. Optional `REALTIME_MODEL` defaults to `gpt-realtime-2.1-mini`. Redeploy after configuration. Never commit secrets or paste them into chat.
 3. Open the HTTPS URL in iPhone Safari. Tap Explore the world, grant camera permission. Enter your private passcode and tap Invite AI companion, then grant mic permission. Speak naturally. Tap Look here to send a fresh frame and ask for a comment. Curiosity is opt-in; it attempts brief unsolicited observations when scenes change and conversation is quiet. It may not always choose to stay silent.
