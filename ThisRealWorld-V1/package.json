@@ -1,1 +1,12 @@
-{"name":"thisrealworld-first-sight","version":"1.0.0","private":true,"type":"module","scripts":{"check":"node --check public/app.js && node --check netlify/functions/session.mjs"},"engines":{"node":">=20"}}
+{
+  "name": "thisrealworld-first-sight",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check public/app.js && node --check netlify/functions/session.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
