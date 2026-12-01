@@ -1,4 +1,3 @@
 [build]
-  base = "ThisRealWorld-V1"
   publish = "public"
   functions = "netlify/functions"
